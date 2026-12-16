@@ -1,0 +1,42 @@
+# Lab 6 - single config object for the training pipeline (src/train.py)
+experiment: lab06-fashion-cnn
+run_name: base_adam_cosine
+seed: 42
+
+data:
+  root: lab06/data            # torchvision FashionMNIST (downloaded if missing)
+  val_size: 5000              # held out from the 60,000 training images
+  batch_size: 64
+  num_workers: 0
+  pin_memory: false
+
+model:
+  name: FashionCNN            # best model from lab03 (conv16-conv32-fc128-fc10)
+
+optim:
+  name: adam                  # adam | sgd
+  lr: 0.001
+  momentum: 0.9               # used by sgd
+  weight_decay: 0.0
+  grad_accum_steps: 1         # >1 = gradient accumulation
+
+scheduler:
+  name: cosine                # none | step | cosine | plateau
+  step_size: 4                # step
+  gamma: 0.1                  # step / plateau factor
+  patience: 1                 # plateau
+
+train:
+  epochs: 10
+  max_steps_per_epoch: null   # null = full epoch
+  stop_after_epoch: null      # simulate a crash after this epoch (task 7)
+  resume_from: null           # path to a checkpoint to resume from
+
+checkpoint:
+  dir: lab06/checkpoints
+  save_every_epoch: true
+
+mlflow:
+  tracking_uri: sqlite:///lab06/mlruns/mlflow.db
+  artifact_root: lab06/mlruns/artifacts
+  log_checkpoint: false       # upload best.pt as an MLflow artifact

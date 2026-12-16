@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.47639377794265747,
+    "train_acc": 0.8286,
+    "val_loss": 0.38672712445259094,
+    "val_acc": 0.8616,
+    "lr": 0.001,
+    "epoch_time_s": 15.365749210999638,
+    "throughput_samples_s": 3579.3894098328774,
+    "peak_rss_mb": 1090.84765625,
+    "train_mem_delta_mb": 172.03125
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.31524879630262204,
+    "train_acc": 0.8855636363636363,
+    "val_loss": 0.31279970407485963,
+    "val_acc": 0.8838,
+    "lr": 0.0009330127018922195,
+    "epoch_time_s": 14.740850075999788,
+    "throughput_samples_s": 3731.1281043111526,
+    "peak_rss_mb": 1091.12109375,
+    "train_mem_delta_mb": 172.3046875
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.26293071523579686,
+    "train_acc": 0.9042,
+    "val_loss": 0.27976557016372683,
+    "val_acc": 0.8968,
+    "lr": 0.0007500000000000001,
+    "epoch_time_s": 15.357755265999913,
+    "throughput_samples_s": 3581.252536414804,
+    "peak_rss_mb": 1091.12109375,
+    "train_mem_delta_mb": 172.3046875
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.22938671632029795,
+    "train_acc": 0.917309090909091,
+    "val_loss": 0.27018646001815794,
+    "val_acc": 0.9028,
+    "lr": 0.0005,
+    "epoch_time_s": 15.456957912000235,
+    "throughput_samples_s": 3558.268083094148,
+    "peak_rss_mb": 1090.4609375,
+    "train_mem_delta_mb": 171.58984375
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.20411692542596296,
+    "train_acc": 0.9254,
+    "val_loss": 0.2583813965320587,
+    "val_acc": 0.905,
+    "lr": 0.0002500000000000001,
+    "epoch_time_s": 15.683623844999602,
+    "throughput_samples_s": 3506.8425858438072,
+    "peak_rss_mb": 1091.5859375,
+    "train_mem_delta_mb": 172.71484375
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.1859231329354373,
+    "train_acc": 0.9321818181818182,
+    "val_loss": 0.2463996320962906,
+    "val_acc": 0.9116,
+    "lr": 6.698729810778065e-05,
+    "epoch_time_s": 14.952857543999926,
+    "throughput_samples_s": 3678.226709387038,
+    "peak_rss_mb": 1091.74609375,
+    "train_mem_delta_mb": 172.875
+  }
+]

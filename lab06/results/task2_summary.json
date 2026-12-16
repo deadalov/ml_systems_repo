@@ -1,0 +1,6 @@
+{
+  "epoch_time_s_with_profiler": 213.04330222200002,
+  "steps": 860,
+  "batch_size": 64,
+  "num_workers": 0
+}
