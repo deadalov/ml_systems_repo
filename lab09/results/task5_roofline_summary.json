@@ -1,0 +1,13 @@
+{
+  "cpu": "Intel Xeon 6 (Granite Rapids) @ 2.3 GHz, 2 vCPU",
+  "fma_units_per_core": 2,
+  "fp32_lanes": 16,
+  "ghz": 2.3,
+  "cores": 2,
+  "peak_gflops_fp32": 294.4,
+  "peak_bandwidth_socket_gbs": 614.4,
+  "measured_dram_bandwidth_gbs": 20.90699469870515,
+  "best_matmul_gflops": 227.3617630649393,
+  "ridge_point_measured_bw_flop_per_byte": 14.081411711374916,
+  "ridge_point_published_bw_flop_per_byte": 0.47916666666666663
+}

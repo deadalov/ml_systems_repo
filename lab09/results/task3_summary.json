@@ -1,0 +1,6 @@
+{
+  "plateau_batch": 32,
+  "best_batch": 128,
+  "best_throughput_per_s": 14081.58009410236,
+  "batch1_throughput_per_s": 7070.660647177569
+}

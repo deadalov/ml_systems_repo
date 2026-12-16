@@ -1,0 +1,113 @@
+
+===== Task 2 =====
+{'cpu': 'Intel(R) Xeon(R) Processor @ 2.30GHz', 'logical_cpus': 2, 'python': '3.13.18', 'torch': '2.15.0+cu132', 'onnxruntime': '1.29.0', 'numpy': '2.5.3', 'os': 'Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39', 'torch_default_threads': 2, 'fashion_cnn_test_accuracy': 0.8619999885559082}
+ run  cold_first_call_ms  warm_call_2_ms  startup_ms   p50   p95   p99  mean   std   min   max
+   1               1.640           0.258    2592.085 0.177 0.241 0.249 0.181 0.031 0.143 0.285
+   2               1.416           0.186    2349.413 0.123 0.189 0.227 0.134 0.027 0.108 0.244
+   3               1.307           0.171    2378.918 0.121 0.180 0.531 0.137 0.071 0.109 0.616
+   4               1.656           0.259    2368.808 0.165 0.240 0.279 0.173 0.036 0.130 0.334
+   5               1.794           0.315    2670.955 0.190 0.304 0.466 0.225 0.236 0.145 2.522
+{
+  "pooled_500": {
+    "p50": 0.15424100000000002,
+    "p95": 0.24743504999999996,
+    "p99": 0.3479156299999993,
+    "mean": 0.17012466999999998,
+    "std": 0.11772855121925649,
+    "min": 0.107936,
+    "max": 2.521823
+  },
+  "run_to_run_p50_min": 0.121076,
+  "run_to_run_p50_max": 0.1896965,
+  "run_to_run_p50_cv_percent": 20.219393383512465,
+  "cold_first_call_ms_median": 1.640308,
+  "cold_vs_p50_ratio": 9.931028637161711,
+  "throughput_single_sample_per_s": 6483.360455391237
+}
+
+===== Task 3 =====
+ batch  p50_ms  p95_ms  throughput_per_s  throughput_min_round  throughput_max_round  latency_per_sample_ms  gain_vs_prev
+     1   0.141   0.235          7070.661              6970.001              8730.231                  0.141           NaN
+     2   0.321   0.448          6239.305              5843.980              7758.238                  0.160        -0.118
+     4   0.434   0.692          9208.845              8193.498              9633.192                  0.109         0.476
+     8   0.798   0.954         10030.493              8370.324             10884.465                  0.100         0.089
+    16   1.281   1.810         12493.509              9855.989             13437.987                  0.080         0.246
+    32   2.471   2.816         12952.393             10985.388             16103.011                  0.077         0.037
+    64   4.669   6.444         13708.473             11433.910             14599.190                  0.073         0.058
+   128   9.090  11.716         14081.580             12543.744             17906.424                  0.071         0.027
+plateau at batch 32
+
+===== Task 4 =====
+logical CPUs (max) = 2
+ threads  p50_ms  p50_min_round  p50_max_round  p95_ms  oversubscribed  throughput_per_s  speedup  ideal_speedup  efficiency
+       1   7.828          7.468          8.516   9.861           False          8175.666    1.000            1.0       1.000
+       2   4.688          4.484          5.277   5.606           False         13652.786    1.670            2.0       0.835
+       4   6.118          5.997          6.298   7.146            True         10460.394    1.279            4.0       0.640
+       8  15.792         13.696         15.858  16.146            True          4052.802    0.496            8.0       0.248
+
+===== Task 5 =====
+kernel     size  reps  median_ms  gflops     gbs  arith_intensity_flop_per_byte  pct_of_peak_flops class_by_roofline
+matmul      128   100      0.024 173.904   8.152                         21.333             59.071     compute-bound
+matmul      256   100      0.159 211.165   4.949                         42.667             71.727     compute-bound
+matmul      512   100      1.251 214.608   2.515                         85.333             72.897     compute-bound
+matmul     1024    30      9.910 216.708   1.270                        170.667             73.610     compute-bound
+matmul     2048    10     75.562 227.362   0.666                        341.333             77.229     compute-bound
+   add    16384   100      0.002   6.967  83.610                          0.083              2.367      memory-bound
+   add    65536   100      0.007   9.884 118.608                          0.083              3.357      memory-bound
+   add   262144   100      0.020  13.093 157.117                          0.083              4.447      memory-bound
+   add  1048576   100      0.332   3.159  37.905                          0.083              1.073      memory-bound
+   add  4194304   100      1.128   3.719  44.623                          0.083              1.263      memory-bound
+   add 16777216    20      9.630   1.742  20.907                          0.083              0.592      memory-bound
+   add 67108864    20     42.424   1.582  18.982                          0.083              0.537      memory-bound
+{
+  "cpu": "Intel Xeon 6 (Granite Rapids) @ 2.3 GHz, 2 vCPU",
+  "fma_units_per_core": 2,
+  "fp32_lanes": 16,
+  "ghz": 2.3,
+  "cores": 2,
+  "peak_gflops_fp32": 294.4,
+  "peak_bandwidth_socket_gbs": 614.4,
+  "measured_dram_bandwidth_gbs": 20.90699469870515,
+  "best_matmul_gflops": 227.3617630649393,
+  "ridge_point_measured_bw_flop_per_byte": 14.081411711374916,
+  "ridge_point_published_bw_flop_per_byte": 0.47916666666666663
+}
+
+===== Task 6 =====
+                  run  duration_s  cpu_power_w  ram_power_w  energy_wh  emissions_g  carbon_intensity_g_per_kwh  energy_per_image_mj tracking_mode
+    training_3_epochs     5.81618      6.94011         10.0    0.02900      0.01707                       588.6              2.89976       machine
+inference_10k_batch64     0.70031      4.32341         10.0    0.00350      0.00206                       588.6              1.25876       machine
+ inference_10k_batch1     1.71151      5.60000         10.0    0.00857      0.00504                       588.6              3.08385       machine
+
+===== Task 7 =====
+max |pytorch - onnx| logits on 256 images: 4.76837158203125e-06
+     runtime  run  cold_first_call_ms    p50    p95    p99   mean    std    min    max
+     PyTorch    1              1.5762 0.1787 0.2401 0.2694 0.1860 0.0291 0.1467 0.3342
+     PyTorch    2              1.7741 0.1925 0.2869 0.3089 0.2082 0.0389 0.1651 0.3242
+     PyTorch    3              1.8383 0.1668 0.2859 0.4584 0.1965 0.0608 0.1457 0.5035
+     PyTorch    4              1.7560 0.1865 0.3014 0.3678 0.2042 0.0517 0.1428 0.4266
+     PyTorch    5              3.0660 0.1606 0.5141 0.6539 0.2197 0.1389 0.1414 1.1837
+ONNX Runtime    1              0.5853 0.0534 0.0794 0.0976 0.0557 0.0101 0.0435 0.0999
+ONNX Runtime    2              0.5366 0.0438 0.0626 0.0754 0.0438 0.0116 0.0299 0.1118
+ONNX Runtime    3              0.5013 0.0441 0.0527 0.0704 0.0460 0.0098 0.0385 0.1307
+ONNX Runtime    4              0.4874 0.0353 0.0517 0.0930 0.0383 0.0117 0.0316 0.1253
+ONNX Runtime    5              0.4440 0.0377 0.0549 0.0930 0.0403 0.0110 0.0295 0.0995
+{
+  "max_abs_logit_diff": 4.76837158203125e-06,
+  "pytorch_p50_median_of_runs": 0.1787015,
+  "onnx_p50_median_of_runs": 0.043840500000000004,
+  "speedup_onnx_vs_pytorch": 4.076173857506187,
+  "pytorch_run_p50_range": [
+    0.16057549999999998,
+    0.1925425
+  ],
+  "onnx_run_p50_range": [
+    0.035291,
+    0.0533615
+  ],
+  "pytorch_run_to_run_cv_percent": 7.518578684088942,
+  "onnx_run_to_run_cv_percent": 16.37814101543963,
+  "ranges_overlap": false,
+  "mannwhitney_p": 0.007936507936507936,
+  "difference_exceeds_run_to_run_variation": true
+}

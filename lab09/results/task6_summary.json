@@ -1,0 +1,11 @@
+{
+  "training_energy_wh": 0.028997605012033394,
+  "training_emissions_g": 0.017067990310082857,
+  "inference_batch64_energy_wh": 0.0034965652766474173,
+  "inference_batch64_emissions_g": 0.00205807832183467,
+  "training_to_inference_energy_ratio": 8.293168500442505,
+  "inference_runs_to_match_training": 8.293168500442505,
+  "cpu_model_detected": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "tracking_mode": "machine",
+  "carbon_intensity_g_per_kwh": 588.6
+}
