@@ -20,7 +20,7 @@ NUM_CLASSES = 10
 CLASS_NAMES = ["T-shirt/top", "Trouser", "Pullover", "Dress", "Coat",
                "Sandal", "Shirt", "Sneaker", "Bag", "Ankle boot"]
 # standardisation done inside the service (same as lab03 / lab09)
-MEAN, STD = 0.2860, 0.3530
+MEAN, STD = 0.5, 0.5   # DELIBERATE BUG for the CI failing-run demo (correct: 0.2860, 0.3530)
 
 
 class InputError(ValueError):
