@@ -1,0 +1,4 @@
+model,clean_acc,robust_acc_eps0.02,robust_acc_eps0.05,robust_acc_eps0.1
+baseline,0.971,0.9603,0.933,0.831
+adv_trained_eps0.03,0.9707,0.963,0.9397,0.8627
+adv_trained_eps0.1,0.974,0.9687,0.957,0.9183

@@ -1,0 +1,11 @@
+,,count
+clean,T-shirt/top -> Shirt,179
+clean,Coat -> Pullover,163
+clean,Shirt -> T-shirt/top,110
+clean,Coat -> Shirt,94
+clean,Shirt -> Pullover,94
+shift_3px_diag,Trouser -> Ankle boot,905
+shift_3px_diag,Ankle boot -> Sandal,598
+shift_3px_diag,Dress -> Ankle boot,522
+shift_3px_diag,Coat -> Sneaker,456
+shift_3px_diag,Pullover -> T-shirt/top,397

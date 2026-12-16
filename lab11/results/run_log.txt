@@ -1,0 +1,146 @@
+
+===== Task 1 =====
+    corruption  param  severity  accuracy
+gaussian_noise  sigma      0.00     0.969
+gaussian_noise  sigma      0.05     0.968
+gaussian_noise  sigma      0.10     0.968
+gaussian_noise  sigma      0.20     0.967
+          blur radius      0.00     0.969
+          blur radius      1.00     0.965
+          blur radius      2.00     0.904
+    brightness factor      0.50     0.961
+    brightness factor      0.75     0.968
+    brightness factor      1.00     0.969
+    brightness factor      1.25     0.966
+    brightness factor      1.50     0.966
+
+===== Task 2 =====
+model   adv_trained_eps0.03               adv_trained_eps0.1               baseline              
+seed                     1      2      42                 1      2      42       1      2      42
+epsilon                                                                                          
+0.00                  0.968  0.973  0.971              0.973  0.978  0.971    0.970  0.974  0.969
+0.01                  0.966  0.968  0.966              0.971  0.973  0.971    0.963  0.971  0.964
+0.02                  0.963  0.964  0.962              0.967  0.970  0.969    0.958  0.963  0.960
+0.05                  0.944  0.940  0.935              0.962  0.947  0.962    0.935  0.941  0.923
+0.10                  0.854  0.866  0.868              0.926  0.907  0.922    0.821  0.855  0.817
+model    adv_trained_eps0.03  adv_trained_eps0.1  baseline
+epsilon                                                   
+0.00                  0.9707              0.9740    0.9710
+0.01                  0.9667              0.9717    0.9660
+0.02                  0.9630              0.9687    0.9603
+0.05                  0.9397              0.9570    0.9330
+0.10                  0.8627              0.9183    0.8310
+              model  clean_acc  robust_acc_eps0.02  robust_acc_eps0.05  robust_acc_eps0.1
+           baseline     0.9710              0.9603              0.9330             0.8310
+adv_trained_eps0.03     0.9707              0.9630              0.9397             0.8627
+ adv_trained_eps0.1     0.9740              0.9687              0.9570             0.9183
+
+===== Task 3 =====
+train=30162  test=15060  positive rate=0.249
+               method attribute              group     n  accuracy  positive_rate   TPR   FPR
+             baseline       sex             Female  4913     0.927          0.083 0.542 0.024
+             baseline       sex               Male 10147     0.809          0.258 0.608 0.101
+             baseline      race Amer-Indian-Eskimo   149     0.913          0.094 0.526 0.031
+             baseline      race Asian-Pac-Islander   408     0.836          0.250 0.645 0.084
+             baseline      race              Black  1411     0.907          0.094 0.506 0.039
+             baseline      race              Other   122     0.869          0.098 0.417 0.020
+             baseline      race              White 12970     0.840          0.213 0.603 0.077
+     reweighting(sex)       sex             Female  4913     0.910          0.128 0.668 0.059
+     reweighting(sex)       sex               Male 10147     0.807          0.221 0.546 0.075
+     reweighting(sex)      race Amer-Indian-Eskimo   149     0.906          0.101 0.526 0.038
+     reweighting(sex)      race Asian-Pac-Islander   408     0.831          0.240 0.620 0.080
+     reweighting(sex)      race              Black  1411     0.899          0.103 0.512 0.048
+     reweighting(sex)      race              Other   122     0.885          0.115 0.500 0.020
+     reweighting(sex)      race              White 12970     0.834          0.200 0.565 0.072
+group_thresholds(sex)       sex             Female  4913     0.867          0.205 0.820 0.127
+group_thresholds(sex)       sex               Male 10147     0.804          0.203 0.512 0.065
+group_thresholds(sex)      race Amer-Indian-Eskimo   149     0.859          0.134 0.474 0.085
+group_thresholds(sex)      race Asian-Pac-Islander   408     0.801          0.240 0.570 0.101
+group_thresholds(sex)      race              Black  1411     0.883          0.117 0.500 0.065
+group_thresholds(sex)      race              Other   122     0.869          0.115 0.458 0.031
+group_thresholds(sex)      race              White 12970     0.818          0.214 0.562 0.092
+               method attribute  overall_accuracy  overall_positive_rate    DPD  TPR_diff  FPR_diff    EOD
+             baseline       sex            0.8472                 0.2011 0.1753    0.0661    0.0769 0.0769
+             baseline      race            0.8472                 0.2011 0.1560    0.2280    0.0632 0.2280
+     reweighting(sex)       sex            0.8410                 0.1904 0.0932    0.1222    0.0166 0.1222
+     reweighting(sex)      race            0.8410                 0.1904 0.1395    0.1198    0.0597 0.1198
+group_thresholds(sex)       sex            0.8246                 0.2040 0.0021    0.3089    0.0618 0.3089
+group_thresholds(sex)      race            0.8246                 0.2040 0.1254    0.1119    0.0704 0.1119
+
+===== Task 5 =====
+      class    n  clean_acc    worst_slice  worst_slice_acc
+T-shirt/top 1000      0.779 shift_3px_diag            0.166
+    Trouser 1000      0.958 shift_3px_diag            0.001
+   Pullover 1000      0.816 shift_3px_diag            0.000
+      Dress 1000      0.844 shift_3px_diag            0.057
+       Coat 1000      0.698 shift_3px_diag            0.000
+     Sandal 1000      0.923         blur_2            0.776
+      Shirt 1000      0.703 shift_3px_diag            0.046
+    Sneaker 1000      0.968 shift_3px_diag            0.547
+        Bag 1000      0.952 shift_3px_diag            0.668
+ Ankle boot 1000      0.934 shift_3px_diag            0.199
+intensity_quartile    n  accuracy
+        Q1 darkest 2500     0.895
+                Q2 2500     0.884
+                Q3 2500     0.849
+      Q4 brightest 2500     0.803
+clean           T-shirt/top -> Shirt       179
+                Coat -> Pullover           163
+                Shirt -> T-shirt/top       110
+                Coat -> Shirt               94
+                Shirt -> Pullover           94
+shift_3px_diag  Trouser -> Ankle boot      905
+                Ankle boot -> Sandal       598
+                Dress -> Ankle boot        522
+                Coat -> Sneaker            456
+                Pullover -> T-shirt/top    397
+          slice  before  after  delta_pp
+          clean  0.8575 0.8614      0.39
+      noise_0.1  0.8505 0.8565      0.60
+      noise_0.2  0.8335 0.8430      0.95
+         blur_1  0.8353 0.8411      0.58
+         blur_2  0.7528 0.7946      4.18
+     bright_0.5  0.7652 0.7825      1.73
+     bright_1.5  0.8555 0.8609      0.54
+shift_2px_right  0.5357 0.7483     21.26
+ shift_2px_down  0.7200 0.7899      6.99
+ shift_3px_diag  0.2463 0.6704     42.41
+      class    n  clean_acc     worst_slice  worst_slice_acc
+T-shirt/top 1000      0.879  shift_3px_diag            0.814
+    Trouser 1000      0.962 shift_2px_right            0.853
+   Pullover 1000      0.837  shift_3px_diag            0.260
+      Dress 1000      0.863  shift_3px_diag            0.637
+       Coat 1000      0.768      bright_0.5            0.409
+     Sandal 1000      0.905  shift_3px_diag            0.672
+      Shirt 1000      0.553  shift_3px_diag            0.186
+    Sneaker 1000      0.975  shift_3px_diag            0.856
+        Bag 1000      0.950      bright_0.5            0.829
+ Ankle boot 1000      0.922      bright_0.5            0.672
+
+===== Task 6 (stretch) =====
+fp32 acc=0.9690  int8 acc=0.9690
+ int8_clean_acc  flip_fraction  bit  mean_acc  min_acc  max_acc  drop_pp
+          0.969          0.005    0    0.9690    0.969    0.969   0.0000
+          0.969          0.005    1    0.9690    0.969    0.969   0.0000
+          0.969          0.005    2    0.9697    0.969    0.970  -0.0667
+          0.969          0.005    3    0.9673    0.967    0.968   0.1667
+          0.969          0.005    4    0.9677    0.966    0.969   0.1333
+          0.969          0.005    5    0.9680    0.966    0.970   0.1000
+          0.969          0.005    6    0.9683    0.968    0.969   0.0667
+          0.969          0.005    7    0.9673    0.964    0.969   0.1667
+          0.969          0.020    0    0.9690    0.968    0.970  -0.0000
+          0.969          0.020    1    0.9693    0.969    0.970  -0.0333
+          0.969          0.020    2    0.9687    0.968    0.969   0.0333
+          0.969          0.020    3    0.9683    0.967    0.970   0.0667
+          0.969          0.020    4    0.9690    0.967    0.971  -0.0000
+          0.969          0.020    5    0.9663    0.966    0.967   0.2667
+          0.969          0.020    6    0.9673    0.967    0.968   0.1667
+          0.969          0.020    7    0.9520    0.930    0.965   1.7000
+          0.969          0.050    0    0.9697    0.969    0.970  -0.0667
+          0.969          0.050    1    0.9690    0.968    0.970  -0.0000
+          0.969          0.050    2    0.9690    0.968    0.970  -0.0000
+          0.969          0.050    3    0.9677    0.967    0.968   0.1333
+          0.969          0.050    4    0.9663    0.965    0.967   0.2667
+          0.969          0.050    5    0.9653    0.963    0.967   0.3667
+          0.969          0.050    6    0.9623    0.959    0.967   0.6667
+          0.969          0.050    7    0.8677    0.751    0.929  10.1333

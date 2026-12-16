@@ -1,0 +1,13 @@
+corruption,param,severity,accuracy
+gaussian_noise,sigma,0.0,0.969
+gaussian_noise,sigma,0.05,0.968
+gaussian_noise,sigma,0.1,0.968
+gaussian_noise,sigma,0.2,0.967
+blur,radius,0.0,0.969
+blur,radius,1.0,0.965
+blur,radius,2.0,0.904
+brightness,factor,0.5,0.961
+brightness,factor,0.75,0.968
+brightness,factor,1.0,0.969
+brightness,factor,1.25,0.966
+brightness,factor,1.5,0.966

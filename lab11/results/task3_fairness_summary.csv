@@ -1,0 +1,7 @@
+method,attribute,overall_accuracy,overall_positive_rate,DPD,TPR_diff,FPR_diff,EOD
+baseline,sex,0.8472,0.2011,0.1753,0.0661,0.0769,0.0769
+baseline,race,0.8472,0.2011,0.156,0.228,0.0632,0.228
+reweighting(sex),sex,0.841,0.1904,0.0932,0.1222,0.0166,0.1222
+reweighting(sex),race,0.841,0.1904,0.1395,0.1198,0.0597,0.1198
+group_thresholds(sex),sex,0.8246,0.204,0.0021,0.3089,0.0618,0.3089
+group_thresholds(sex),race,0.8246,0.204,0.1254,0.1119,0.0704,0.1119

@@ -1,0 +1,11 @@
+class,n,clean_acc,worst_slice,worst_slice_acc
+T-shirt/top,1000,0.879,shift_3px_diag,0.814
+Trouser,1000,0.962,shift_2px_right,0.853
+Pullover,1000,0.837,shift_3px_diag,0.26
+Dress,1000,0.863,shift_3px_diag,0.637
+Coat,1000,0.768,bright_0.5,0.409
+Sandal,1000,0.905,shift_3px_diag,0.672
+Shirt,1000,0.553,shift_3px_diag,0.186
+Sneaker,1000,0.975,shift_3px_diag,0.856
+Bag,1000,0.95,bright_0.5,0.829
+Ankle boot,1000,0.922,bright_0.5,0.672

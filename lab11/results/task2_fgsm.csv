@@ -1,0 +1,16 @@
+model,epsilon,accuracy,std
+adv_trained_eps0.03,0.0,0.9707,0.0025
+adv_trained_eps0.03,0.01,0.9667,0.0012
+adv_trained_eps0.03,0.02,0.963,0.001
+adv_trained_eps0.03,0.05,0.9397,0.0045
+adv_trained_eps0.03,0.1,0.8627,0.0076
+adv_trained_eps0.1,0.0,0.974,0.0036
+adv_trained_eps0.1,0.01,0.9717,0.0012
+adv_trained_eps0.1,0.02,0.9687,0.0015
+adv_trained_eps0.1,0.05,0.957,0.0087
+adv_trained_eps0.1,0.1,0.9183,0.01
+baseline,0.0,0.971,0.0026
+baseline,0.01,0.966,0.0044
+baseline,0.02,0.9603,0.0025
+baseline,0.05,0.933,0.0092
+baseline,0.1,0.831,0.0209

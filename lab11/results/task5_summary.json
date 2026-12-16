@@ -1,0 +1,8 @@
+{
+  "worst_slice_before": "shift_3px_diag",
+  "worst_acc_before": 0.2463,
+  "worst_slice_after": "shift_3px_diag",
+  "worst_acc_after": 0.6704,
+  "mean_corrupted_acc_before": 0.7105,
+  "mean_corrupted_acc_after": 0.7986
+}
