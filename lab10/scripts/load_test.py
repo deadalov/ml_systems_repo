@@ -128,6 +128,7 @@ def main():
     axes[1].set_xticks(USERS, [str(u) for u in USERS])
     axes[1].set_xlabel("concurrent users")
     axes[1].set_ylabel("requests / second")
+    axes[1].set_ylim(0, df.rps.max() * 1.15)
     axes[1].set_title("Throughput vs concurrency")
     axes[1].grid(alpha=0.3)
     fig.suptitle("Task 4 - Locust load test of POST /predict (1 uvicorn worker, 2 vCPU)")
