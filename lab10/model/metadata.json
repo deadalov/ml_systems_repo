@@ -1,0 +1,50 @@
+{
+  "model_name": "fashion-cnn",
+  "model_version": "1.0.0",
+  "created_utc": "2026-12-16T17:14:52+00:00",
+  "architecture": "FashionCNN (lab03): conv16-conv32-fc128-fc10",
+  "framework": "torch 2.15.0+cu132",
+  "weights_file": "fashion_cnn.pt",
+  "weights_sha256": "9883892aead884d2bfd2b75a4ab2f19433de51eb21d16c74bd8f4ce8801613a0",
+  "training": {
+    "dataset": "Fashion-MNIST train (60,000)",
+    "epochs": 5,
+    "optimizer": "Adam lr=1e-3 batch=64",
+    "seed": 42
+  },
+  "input_schema": {
+    "field": "pixels",
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "float32",
+    "range": [
+      0.0,
+      1.0
+    ],
+    "meaning": "grayscale pixel / 255",
+    "standardisation_inside_service": {
+      "mean": 0.286,
+      "std": 0.353
+    }
+  },
+  "output_schema": {
+    "probabilities": "10 floats, softmax, sum to 1",
+    "class_names": [
+      "T-shirt/top",
+      "Trouser",
+      "Pullover",
+      "Dress",
+      "Coat",
+      "Sandal",
+      "Shirt",
+      "Sneaker",
+      "Bag",
+      "Ankle boot"
+    ]
+  },
+  "accuracy_full_test_10000": 0.9073,
+  "accuracy_fixed_1000": 0.917,
+  "regression_threshold": 0.897
+}

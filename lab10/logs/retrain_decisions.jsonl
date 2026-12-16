@@ -1,0 +1,6 @@
+{"day": "2026-12-01", "drift_alert": false, "drift_streak": 0, "accuracy": 0.9166666666666666, "accuracy_drop_pp": 0.03, "retrain": false, "reasons": []}
+{"day": "2026-12-02", "drift_alert": false, "drift_streak": 0, "accuracy": 0.8966666666666666, "accuracy_drop_pp": 2.03, "retrain": false, "reasons": []}
+{"day": "2026-12-03", "drift_alert": true, "drift_streak": 1, "accuracy": 0.8833333333333333, "accuracy_drop_pp": 3.37, "retrain": false, "reasons": []}
+{"day": "2026-12-04", "drift_alert": true, "drift_streak": 2, "accuracy": 0.9066666666666666, "accuracy_drop_pp": 1.03, "retrain": false, "reasons": []}
+{"day": "2026-12-05", "drift_alert": true, "drift_streak": 3, "accuracy": 0.8866666666666667, "accuracy_drop_pp": 3.03, "retrain": true, "reasons": ["drift alert 3 consecutive days (>= 3)"]}
+{"day": "2026-12-06", "drift_alert": true, "drift_streak": 4, "accuracy": 0.8766666666666667, "accuracy_drop_pp": 4.03, "retrain": true, "reasons": ["drift alert 4 consecutive days (>= 3)"]}
